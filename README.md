@@ -7,6 +7,7 @@ A modern vocabulary learning application developed for YDS and YÖKDİL exam pre
 ![React](https://img.shields.io/badge/React-Frontend-61DAFB)
 ![SQLite](https://img.shields.io/badge/SQLite-Database-003B57)
 ![Status](https://img.shields.io/badge/Status-Active-success) 
+[![CI](https://github.com/halukcansarioz/Yds-Ai-Vocabulary-App/actions/workflows/ci.yml/badge.svg)](https://github.com/halukcansarioz/Yds-Ai-Vocabulary-App/actions/workflows/ci.yml)
 
 
 ## 🎯 Target Audience
