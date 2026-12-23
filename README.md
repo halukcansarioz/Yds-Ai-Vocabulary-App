@@ -2,6 +2,8 @@
 
 A modern vocabulary learning application developed for YDS and YÖKDİL exam preparation.
 
+![YDS AI Vocabulary App Preview](Yds-Ai-Vocabulary-App.png)
+
 ![Python](https://img.shields.io/badge/Python-3.11-blue)
 ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688)
 ![React](https://img.shields.io/badge/React-Frontend-61DAFB)
@@ -25,7 +27,7 @@ This project is designed for:
   - Add words
   - Edit words
   - Delete words
-  - Search words
+  - Instant search (add, search, edit, and delete words)
 
 - 🎴 Flashcard Study Mode
   - Randomized flashcards
@@ -34,7 +36,7 @@ This project is designed for:
 
 - 🧠 Spaced Repetition System (SRS)
   - Daily reviews
-  - Weak word detection
+  - Weak word detection & analysis
   - Knowledge level tracking
 
 - 📊 Analytics Dashboard
@@ -77,18 +79,6 @@ flowchart LR
 - Git
 - GitHub
 
-## 🚀 Key Features
-
-- 📚 Vocabulary Management
-- 🎴 Flashcard Study Mode
-- 🧠 Spaced Repetition System (SRS)
-- 🔴 Weak Word Analysis
-- 📊 Progress Dashboard
-- 🏆 Most Reviewed Words
-- 📥 CSV Vocabulary Import
-- 🔍 Instant Search
-- 📈 Success Rate Tracking
-
 ## 📋 Roadmap
 
 ### Completed
@@ -107,8 +97,27 @@ flowchart LR
 - [ ] User Accounts
 - [ ] Cloud Sync
 - [ ] Mobile Application
+- [ ] Automatic meaning generation
+- [ ] Academic article analysis
+- [ ] Personalized recommendations
+
+## 📁 Project Structure
+
+```text
+Yds-Ai-Vocabulary-App/
+├── .github/workflows/          # GitHub Actions CI workflows
+├── backend/                    # FastAPI backend & SQLAlchemy models
+├── frontend/                   # React + Vite frontend
+├── .gitignore                  # Git ignore rules
+├── CHANGELOG.md                # Project changelog
+├── LICENSE                     # MIT License
+├── README.md                   # Project documentation
+└── Yds-Ai-Vocabulary-App.png   # Project preview image
+```
 
 ## 🚀 Installation
+
+> **Note on Environment Variables:** The `.env` file is not tracked in this repository. Please create a local `.env` file with the required environment variables before running the application.
 
 ### Backend
 
@@ -146,18 +155,9 @@ Swagger:
 http://127.0.0.1:8000/docs
 ```
 
-## 🔮 Planned Features
-
-- AI-powered word generation
-- Automatic meaning generation
-- PDF vocabulary extraction
-- Academic article analysis
-- Personalized recommendations
-- User accounts
-
 ## 👨‍💻 Developer
 
-HalukCan Sarıöz
+Haluk Can Sarıöz
 
 GitHub:
 https://github.com/halukcansarioz
