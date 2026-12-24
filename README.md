@@ -155,12 +155,13 @@ Swagger:
 http://127.0.0.1:8000/docs
 ```
 
-## 👨‍💻 Developer
-
-Haluk Can Sarıöz
-
-GitHub:
-https://github.com/halukcansarioz
+## Author & Contact
+- **Haluk Can Sarıöz** — System & Test Engineer @ TÜBİTAK BİLGEM
+- **Portfolio:** `https://halukcansarioz.github.io/`
+- **LinkedIn:** `https://www.linkedin.com/in/halukcan-sar%C4%B1%C3%B6z/`
+- **GitHub:** `https://github.com/halukcansarioz`
+- **X:** `https://x.com/OzHalukcan`
+- **Email:** `halukcansarioz19@gmail.com`
 
 ## 📄 License
 
